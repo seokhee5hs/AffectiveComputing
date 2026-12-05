@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>2026년 2학기 감성컴퓨팅-한신대학교 오석희 교수</title>
+  <link rel="stylesheet" href="./css/style.css">
+  <script defer src="./data/episodes.js"></script>
+  <script defer src="./js/common.js"></script>
+  <script defer src="./js/viewer.js"></script>
+</head>
+<body class="viewer-page">
+  <a class="skip-link" href="#main">본문으로 건너뛰기</a>
+  <header class="site-header viewer-header">
+    <div class="site-header-inner">
+      <a class="brand" href="./index.html#episodes"><span class="brand-mark" aria-hidden="true"></span>회차 목록</a>
+      <div class="viewer-tools" data-viewer-controls hidden>
+        <label class="visually-hidden" for="episode-select">회차 선택</label>
+        <select id="episode-select"></select>
+        <button class="button mode-toggle" type="button" id="mode-toggle" aria-pressed="false">프레젠테이션 모드</button>
+      </div>
+    </div>
+    <progress id="reading-progress" class="reading-progress" max="100" value="0" aria-label="회차 진행률" hidden></progress>
+  </header>
+  <main id="main" class="reader">
+    <div id="viewer-content" hidden>
+      <header class="episode-heading" id="episode-heading">
+        <p class="eyebrow" id="episode-number"></p>
+        <h1 id="episode-title"></h1>
+        <p id="episode-summary"></p>
+      </header>
+      <p class="sample-status" id="sample-status" hidden>제작 중인 회차입니다. 샘플 대사와 컷 배치를 미리 볼 수 있습니다.</p>
+      <div id="panels" class="panels"></div>
+      <nav class="presentation-controls" id="presentation-controls" aria-label="컷 이동" hidden>
+        <button class="button" type="button" id="previous-panel">← 이전 컷</button>
+        <p id="panel-status" aria-live="polite"></p>
+        <button class="button" type="button" id="next-panel">다음 컷 →</button>
+      </nav>
+      <nav class="episode-nav" id="episode-nav" aria-label="회차 이동"></nav>
+    </div>
+    <section id="viewer-error" hidden>
+      <h1>회차를 찾을 수 없습니다</h1>
+      <a class="button primary" href="./index.html#episodes">회차 목록으로</a>
+    </section>
+    <noscript><p>웹툰을 보려면 브라우저에서 JavaScript를 켜 주세요.</p></noscript>
+  </main>
+</body>
+</html>
