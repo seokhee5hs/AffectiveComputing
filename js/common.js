@@ -29,5 +29,9 @@
     return `./viewer.html?ep=${encodeURIComponent(id)}`;
   }
 
-  window.Webtoon = { readEpisodes, markRead, element, episodeUrl };
+  function episodeLabel(episode, index) {
+    return `${index + 1}화 · ${episode.week}주차`;
+  }
+
+  window.Webtoon = { readEpisodes, markRead, element, episodeUrl, episodeLabel };
 })();

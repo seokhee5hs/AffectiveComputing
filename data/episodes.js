@@ -1,4 +1,4 @@
-/* 회차 목록과 뷰어가 함께 읽는 본편 데이터. */
+/* 회차 목록과 뷰어가 함께 읽는 본편 데이터. id는 공유 링크와 읽음 상태에 사용한다. */
 window.WEBTOON_EPISODES = [
   {
     "id": "01",
@@ -111,6 +111,10 @@ window.WEBTOON_EPISODES = [
         ],
         "narration": "다음 실험의 재료는 첫날의 한마디였다."
       }
+    ],
+    "week": 1,
+    "sources": [
+      "1주차_감성컴퓨팅 개요_오석희.pdf"
     ]
   },
   {
@@ -219,6 +223,103 @@ window.WEBTOON_EPISODES = [
         ],
         "narration": "팀은 다음 실습에서 감지와 반응을 연결해 보기로 했다."
       }
+    ],
+    "week": 2,
+    "sources": [
+      "2주차 감성컴퓨팅 강의자료.pdf",
+      "자료_심리학과 인지과학에서 연구된 감정.pdf"
+    ]
+  },
+  {
+    "id": "11",
+    "week": 3,
+    "title": "되묻는 기계",
+    "keywords": [
+      "엘리자 효과",
+      "웨어러블"
+    ],
+    "summary": "같은 말에도 되묻는 답은 마음을 이해한 듯 들린다. 팀은 기계가 실제로 받은 단서부터 확인한다.",
+    "status": "published",
+    "thumbnail": "./assets/images/ep11/thumb.webp",
+    "thumbnailFallback": "./assets/images/cover.webp",
+    "sources": [
+      "3주차 감성컴퓨팅 강의자료.pdf",
+      "3주차 감성컴퓨팅 강의자료_감성인식 AI역할.pdf",
+      "3주차 감성컴퓨팅 강의자료_감성컴퓨팅미래 소개.pdf"
+    ],
+    "panels": [
+      {
+        "image": "./assets/images/ep11/panel_01.png",
+        "alt": "창가 실습실에서 소연이 오래된 단말기의 대화창을 보고, 민서는 대답을 기다리듯 몸을 앞으로 기울인다.",
+        "bubbles": [
+          {
+            "speaker": "소연",
+            "text": "“발표가 걱정돼.”라고 입력하니까, 다시 이유를 묻네.",
+            "position": "top-left"
+          }
+        ],
+        "narration": "초기 대화 프로그램 ELIZA는 패턴에 맞춰 사용자의 말을 질문으로 되돌려 주었다."
+      },
+      {
+        "image": "./assets/images/ep11/panel_02.png",
+        "alt": "교수가 단말기 옆에 서로 마주 보는 카드 두 장을 펼친다. 민서는 아직 화면을 바라본다.",
+        "bubbles": [
+          {
+            "speaker": "교수",
+            "text": "되묻는 말만으로도 내 마음을 이해한 것처럼 느낄 수 있어요.",
+            "position": "top-left"
+          }
+        ],
+        "narration": "이처럼 단순한 응답에 이해나 공감을 읽는 현상을 엘리자 효과라고 부른다."
+      },
+      {
+        "image": "./assets/images/ep11/panel_03.png",
+        "alt": "준호가 모아 옆에 카메라와 마이크를 놓고, 사람의 눈과 귀 아이콘이 있는 카드 옆에 놓는다.",
+        "bubbles": [
+          {
+            "speaker": "준호",
+            "text": "카메라는 얼굴을, 마이크는 소리를 받는구나.",
+            "position": "top-left"
+          }
+        ],
+        "narration": "감성컴퓨팅 시스템은 카메라·마이크·생리 센서처럼 입력의 종류에 따라 다른 특징을 얻는다."
+      },
+      {
+        "image": "./assets/images/ep11/panel_04.png",
+        "alt": "준호가 말과 표정이 다른 순간에 기록된 두 장의 카드를 놓고, 민서와 소연이 같은 순간끼리 맞춘다.",
+        "bubbles": [
+          {
+            "speaker": "소연",
+            "text": "얼굴이 웃기 시작한 때랑 말한 때를 맞춰야 같이 볼 수 있겠네.",
+            "position": "top-right"
+          }
+        ],
+        "narration": "여러 신호를 결합할 때는 서로 다른 신호의 시간대를 맞추고 어긋난 단서도 살핀다."
+      },
+      {
+        "image": "./assets/images/ep11/panel_05.png",
+        "alt": "복도에서 걸어온 민서가 손목 장치를 보인다. 소연은 걸음과 긴장 모두 심박에 영향을 줄 수 있다고 말한다.",
+        "bubbles": [
+          {
+            "speaker": "민서",
+            "text": "걷고 와서 심장이 빨리 뛴 건데, 긴장했다고 볼 수도 있겠네.",
+            "position": "top-left"
+          }
+        ],
+        "narration": "웨어러블 연구는 스트레스 신호를 알아차리고 휴식을 제안하는 데 활용된다. 센서 값에는 움직임과 개인차도 영향을 준다."
+      },
+      {
+        "image": "./assets/images/ep11/panel_06.png",
+        "alt": "세 학생은 모아 옆 노트에 숨을 고르는 그림과 휴식을 고르는 두 그림을 놓는다.",
+        "bubbles": [
+          {
+            "speaker": "소연",
+            "text": "모아가 답을 정하는 대신, 잠깐 쉬고 싶은지 물어보면 어때?",
+            "position": "top-right"
+          }
+        ],
+        "narration": "감지한 단서를 어떻게 제안으로 바꿀지는 다음 실습에서 다시 시험하기로 했다."
+      }
     ]
   },
   {
@@ -316,6 +417,30 @@ window.WEBTOON_EPISODES = [
         "narration": "오경보는 어떤 정보를 더 확인해야 할지 보여 주었다."
       },
       {
+        "image": "./assets/images/ep03/panel_08.png",
+        "alt": "교실에서 누운 의자 장면을 종이 자동차 모형과 운전석 UX 모형으로 옮겨 실험해 본다.",
+        "bubbles": [
+          {
+            "speaker": "준호",
+            "text": "차 안에선 큰 소리만 듣고 운전자가 놀랐다고 할 수 없겠네.",
+            "position": "top-left"
+          }
+        ],
+        "narration": "모빌리티에서는 실내 상황과 운전 맥락을 같이 고려해야 오경보를 줄일 수 있다."
+      },
+      {
+        "image": "./assets/images/ep03/panel_09.png",
+        "alt": "민서가 종이 운전대 옆에서 쉬어 갈 수 있는 경로와 경고를 끄는 버튼을 비교해 본다.",
+        "bubbles": [
+          {
+            "speaker": "민서",
+            "text": "위험을 먼저 알려 주고, 휴식 제안은 내가 고르게 해 줘.",
+            "position": "top-right"
+          }
+        ],
+        "narration": "감성 모빌리티 UX는 안전에 필요한 반응과 사용자가 선택할 편의 기능을 구분한다."
+      },
+      {
         "image": "./assets/images/ep03/panel_07.png",
         "alt": "셋이 모아를 보며 수업을 마친다. 민서가 진정된 얼굴로 웃는데 모아의 표시창도 반쯤 감겨 같은 표정처럼 보인다.",
         "bubbles": [
@@ -326,6 +451,194 @@ window.WEBTOON_EPISODES = [
           }
         ],
         "narration": "불이 꺼진 순간, 세 사람은 모아의 표정에 마음을 읽었다."
+      }
+    ],
+    "week": 4,
+    "sources": [
+      "4주차 감성컴퓨팅 강의자료.pdf",
+      "4주차 보충자료_모빌리티 감성.pdf"
+    ]
+  },
+  {
+    "id": "12",
+    "week": 5,
+    "title": "힌트만 줄래?",
+    "keywords": [
+      "음성 AI",
+      "적응형 학습"
+    ],
+    "summary": "모아에게 같은 말을 다르게 건네고, 학습자가 직접 힌트를 고르는 화면을 만들어 본다.",
+    "status": "published",
+    "thumbnail": "./assets/images/ep12/thumb.webp",
+    "thumbnailFallback": "./assets/images/cover.webp",
+    "sources": [
+      "5주차 감성컴퓨팅 강의자료.pdf",
+      "5주차 감성컴퓨팅 강의자료_보충_에듀테크.pdf",
+      "5주차 감성컴퓨팅 강의자료_보충_음성 ai.pdf"
+    ],
+    "panels": [
+      {
+        "image": "./assets/images/ep12/panel_01.png",
+        "alt": "실습대의 마이크 앞에서 민서가 낮고 작은 목소리로 말한다. 준호는 모아 옆에 문장 카드 하나를 올린다.",
+        "bubbles": [
+          {
+            "speaker": "민서",
+            "text": "모아야, 괜찮아. 계속해도 돼.",
+            "position": "top-left"
+          }
+        ],
+        "narration": "음성 인터페이스에서는 글로 옮긴 내용과 말이 전달되는 방식이 각각 단서가 된다."
+      },
+      {
+        "image": "./assets/images/ep12/panel_02.png",
+        "alt": "준호와 소연이 마이크·카드·스피커 그림으로 음성 처리 단계를 놓아 본다.",
+        "bubbles": [
+          {
+            "speaker": "소연",
+            "text": "말은 글로 옮기고, 답변은 다시 소리로 내는 거구나.",
+            "position": "top-right"
+          }
+        ],
+        "narration": "전형적인 음성 AI 흐름은 음성 인식(STT), 언어 처리, 음성 합성(TTS)으로 나뉜다."
+      },
+      {
+        "image": "./assets/images/ep12/panel_03.png",
+        "alt": "동일한 빈 카드 위 두 파형을 나란히 대고 민서가 목소리를 다르게 들려준다.",
+        "bubbles": [
+          {
+            "speaker": "준호",
+            "text": "글로 옮기면 같은 문장인데, 멈추는 간격은 다르네.",
+            "position": "top-left"
+          }
+        ],
+        "narration": "말의 내용 외에도 억양·속도·휴지가 해석에 영향을 준다."
+      },
+      {
+        "image": "./assets/images/ep12/panel_04.png",
+        "alt": "소연과 준호가 학습 화면의 연습 카드 두 장을 비교한다. 한 장에만 빛바랜 별과 회전 화살표가 있다.",
+        "bubbles": [
+          {
+            "speaker": "소연",
+            "text": "같은 문제를 다시 푼 이유가 막혀서인지, 더 연습하고 싶어서인지 물어보자.",
+            "position": "top-right"
+          }
+        ],
+        "narration": "에듀테크는 풀이 시간·재시도 같은 단서를 종합해 힌트나 다른 난이도를 제안할 수 있다."
+      },
+      {
+        "image": "./assets/images/ep12/panel_05.png",
+        "alt": "민서가 두 해법 카드 중에서 힌트 카드를 직접 고른다. 소연은 이를 지켜보며 노트에 그린다.",
+        "bubbles": [
+          {
+            "speaker": "민서",
+            "text": "답은 아직 보고 싶지 않아. 힌트만 볼래.",
+            "position": "top-left"
+          }
+        ],
+        "narration": "학습자가 도움의 종류를 고르면 시스템의 추정이 곧바로 학습 결정을 대신하는 일을 줄일 수 있다."
+      },
+      {
+        "image": "./assets/images/ep12/panel_06.png",
+        "alt": "모아가 부드러운 억양으로 응답한다. 세 사람은 표정이 조금 누그러진 채 화면을 바라본다.",
+        "bubbles": [
+          {
+            "speaker": "민서",
+            "text": "같은 답인데 말투가 부드러우니까 배려해 주는 것 같아.",
+            "position": "top-right"
+          }
+        ],
+        "narration": "팀은 다음 시간에 감정을 드러내는 응답과 실제 경험 사이의 차이를 살펴보기로 했다."
+      }
+    ]
+  },
+  {
+    "id": "13",
+    "week": 6,
+    "title": "위로가 필요할 때",
+    "keywords": [
+      "감성 지능",
+      "Claude의 기능적 감정"
+    ],
+    "summary": "발표를 연습한 팀은 상황에 맞춰 바뀌는 AI의 응답을 비교하고, 어떤 답이 실제로 도움이 되는지 묻는다.",
+    "status": "published",
+    "thumbnail": "./assets/images/ep13/thumb.webp",
+    "thumbnailFallback": "./assets/images/cover.webp",
+    "sources": [
+      "6주차 감성컴퓨팅 강의자료 PDF.pdf",
+      "6주차 보충자료_Claude_AI_Functional_Emotions.pdf"
+    ],
+    "panels": [
+      {
+        "image": "./assets/images/ep13/panel_01.png",
+        "alt": "발표 연습을 마친 민서가 노트를 닫고, 소연이 민서에게 지금 어떤 상태인지 먼저 묻는다.",
+        "bubbles": [
+          {
+            "speaker": "소연",
+            "text": "방금 어땠어? 조금 쉬고 나서 다시 할까?",
+            "position": "top-left"
+          }
+        ],
+        "narration": "감성 지능은 감정을 알아차리고 조절하며 다음 행동에 활용하는 능력을 포함한다."
+      },
+      {
+        "image": "./assets/images/ep13/panel_02.png",
+        "alt": "교수와 민서가 긴장이라는 신호를 준비 점검으로 활용하는 짧은 대화를 나눈다.",
+        "bubbles": [
+          {
+            "speaker": "민서",
+            "text": "떨린다는 걸 알고 나니까, 발표 첫 문장부터 다시 연습하고 싶어요.",
+            "position": "top-right"
+          }
+        ],
+        "narration": "감정을 없애기보다 자신에게 필요한 행동을 정하는 데 활용할 수 있다."
+      },
+      {
+        "image": "./assets/images/ep13/panel_03.png",
+        "alt": "준호와 소연이 대화 모델에 실습에 쓰는 두 상황 카드를 넣는다. 한 장은 성공, 한 장은 실수를 그림으로 보여 준다.",
+        "bubbles": [
+          {
+            "speaker": "준호",
+            "text": "성공했다고 하면 축하하고, 실수했다고 하면 말투부터 달라져.",
+            "position": "top-left"
+          }
+        ],
+        "narration": "Claude 보충자료는 문맥에 따라 달라지는 반응을 기능적 감정의 관점에서 살펴본다."
+      },
+      {
+        "image": "./assets/images/ep13/panel_04.png",
+        "alt": "교수가 같은 상황 카드에서 조건 하나만 바꿔 보자고 손을 들어 제안한다.",
+        "bubbles": [
+          {
+            "speaker": "교수",
+            "text": "상황을 바꿨을 때 응답이 어떻게 달라지는지 비교해 봅시다.",
+            "position": "top-left"
+          }
+        ],
+        "narration": "응답 표현과 행동 변화는 실험할 수 있다. 그것만으로 주관적 감정 경험을 판단하기는 어렵다."
+      },
+      {
+        "image": "./assets/images/ep13/panel_05.png",
+        "alt": "민서와 준호가 응답 예시를 나란히 읽는다. 하나는 공감하는 말이고 다른 하나는 선택지를 주는 말이다.",
+        "bubbles": [
+          {
+            "speaker": "민서",
+            "text": "위로도 좋지만, 내가 원하는 걸 물어보는 답이 더 편해.",
+            "position": "top-right"
+          }
+        ],
+        "narration": "공감처럼 보이는 응답은 사람에게 실제로 어떤 도움이 되는지를 기준으로 평가할 수 있다."
+      },
+      {
+        "image": "./assets/images/ep13/panel_06.png",
+        "alt": "모아의 표시창을 보며 세 학생이 응답을 멈추는 버튼과 효과를 확인할 노트를 준비한다.",
+        "bubbles": [
+          {
+            "speaker": "소연",
+            "text": "어떤 입력을 넣었는지랑 우리가 받은 답을 둘 다 남겨 두자.",
+            "position": "top-left"
+          }
+        ],
+        "narration": "다음 시간에는 모아의 반응을 구성 요소별로 나눠 살핀다."
       }
     ]
   },
@@ -434,6 +747,30 @@ window.WEBTOON_EPISODES = [
         "narration": "응답 변화는 관찰할 수 있다. 주관적 경험을 확인할 기준은 토론으로 남았다."
       },
       {
+        "image": "./assets/images/ep04/panel_09.png",
+        "alt": "계단을 올라온 민서가 숨을 고른다. 교수가 간단한 신체 신호 그림을 가리킨다.",
+        "bubbles": [
+          {
+            "speaker": "교수",
+            "text": "몸에서 올라오는 신호도 지금 내 상태를 판단하는 데 쓰이죠.",
+            "position": "top-left"
+          }
+        ],
+        "narration": "다마지오의 체화된 마음 관점은 신체 상태와 항상성 조절이 느낌·판단에 관여한다고 본다."
+      },
+      {
+        "image": "./assets/images/ep04/panel_10.png",
+        "alt": "소연이 모아의 반응을 입력 카드, 시험 기록, 멈춤 버튼으로 점검한다.",
+        "bubbles": [
+          {
+            "speaker": "소연",
+            "text": "답을 따라가기 전에 시험 기록을 보고, 필요하면 우리가 멈추자.",
+            "position": "top-right"
+          }
+        ],
+        "narration": "초지능 보충자료는 내부를 전부 알기 어려운 시스템도 시험·감사 가능성과 인간의 최종 통제로 다뤄야 한다고 제안한다."
+      },
+      {
         "image": "./assets/images/ep04/panel_07.png",
         "alt": "소연이 모아 옆의 전원 버튼을 손가락으로 가리킨다. 교수는 실습용 응답을 끄거나 점검하는 방법을 함께 적는다.",
         "bubbles": [
@@ -462,6 +799,12 @@ window.WEBTOON_EPISODES = [
         ],
         "narration": "표정을 읽는 첫 실습에 세 사람이 참가하기로 했다."
       }
+    ],
+    "week": 7,
+    "sources": [
+      "7주차 강의자료_기계의 감정과 감정 시스템.pdf",
+      "7주차_보충자료_The_Embodied_Mind.pdf",
+      "7주차_보충자료_Navigating_Superintelligence.pdf"
     ]
   },
   {
@@ -559,6 +902,30 @@ window.WEBTOON_EPISODES = [
         "narration": "관찰 기록과 경험을 구별하면 결과를 설명하기 쉬워진다."
       },
       {
+        "image": "./assets/images/ep05/panel_09.png",
+        "alt": "준호와 소연이 이미지 자료를 표, 숫자 배열, 그래프로 옮기기 위해 도구 카드를 펼친다.",
+        "bubbles": [
+          {
+            "speaker": "준호",
+            "text": "얼굴 영상은 OpenCV, 이미지 배열은 NumPy로 살펴보자.",
+            "position": "top-left"
+          }
+        ],
+        "narration": "Pandas로 표를 정리하고, Matplotlib으로 분포나 실험 결과를 시각화할 수 있다."
+      },
+      {
+        "image": "./assets/images/ep05/panel_10.png",
+        "alt": "훈련용과 시험용 사진 카드가 다른 쟁반에 놓인다. 민서는 같은 사람이 양쪽에 섞이지 않았는지 점검한다.",
+        "bubbles": [
+          {
+            "speaker": "민서",
+            "text": "이미 연습한 얼굴만으론 새 입력에서 잘 되는지 모르잖아.",
+            "position": "top-right"
+          }
+        ],
+        "narration": "TensorFlow·Keras는 신경망을 구성·학습하는 데, scikit-learn은 데이터 분할과 평가에도 활용된다."
+      },
+      {
         "image": "./assets/images/ep05/panel_07.png",
         "alt": "준호가 같은 표정으로 고개만 돌려 보려 카메라 위치를 확인한다. 소연이 책상 스탠드 빛이 한쪽으로 들어오는 것을 가리킨다.",
         "bubbles": [
@@ -581,6 +948,12 @@ window.WEBTOON_EPISODES = [
         "bubbles": [],
         "narration": "다음 실습에서는 조건을 하나씩 바꿔 보기로 했다."
       }
+    ],
+    "week": 9,
+    "sources": [
+      "9주차 감성컴퓨팅 강의자료_FACS.pdf",
+      "9주차 감성컴퓨팅 강의자료_머신러닝 PDF.pdf",
+      "9주차 감성컴퓨팅 강의자료_얼굴표정 실습.pdf"
     ]
   },
   {
@@ -706,6 +1079,10 @@ window.WEBTOON_EPISODES = [
         ],
         "narration": "다음 실습의 입력은 얼굴 대신 한글 문장이었다."
       }
+    ],
+    "week": 10,
+    "sources": [
+      "10주차 강의자료_파이썬을 이용한 얼굴 표정 분석.pdf"
     ]
   },
   {
@@ -819,6 +1196,10 @@ window.WEBTOON_EPISODES = [
         ],
         "narration": "이제 팀은 성능만큼 어떤 데이터를 써도 되는지 고민하기 시작했다."
       }
+    ],
+    "week": 11,
+    "sources": [
+      "11주차 강의자료_한글 텍스트 감정분석.pdf"
     ]
   },
   {
@@ -856,6 +1237,18 @@ window.WEBTOON_EPISODES = [
           }
         ],
         "narration": "페이페이 리의 인간 중심 AI 논의는 사람의 존엄성과 선택에 초점을 둔다."
+      },
+      {
+        "image": "./assets/images/ep08/panel_08.png",
+        "alt": "소연과 준호가 페이페이 리 강의 뒤, 학습에 들어간 여러 이미지 카드와 새 상황 카드를 비교한다.",
+        "bubbles": [
+          {
+            "speaker": "소연",
+            "text": "ImageNet처럼 예시가 많아도, 우리 교실에서 잘 되는지는 따로 시험해야겠죠?",
+            "position": "top-right"
+          }
+        ],
+        "narration": "컴퓨터 비전의 발전에는 대규모 학습 자료가 기여했다. 실제 적용에서는 대상 환경과 사용자에 맞는 검증이 필요하다."
       },
       {
         "image": "./assets/images/ep08/panel_03.png",
@@ -937,6 +1330,10 @@ window.WEBTOON_EPISODES = [
         ],
         "narration": "발표용 데모에는 팀이 동의해 준비한 녹음과 배경음을 사용한다."
       }
+    ],
+    "week": 12,
+    "sources": [
+      "12주차 강의자료_인간 중심 AI의 미래.pdf"
     ]
   },
   {
@@ -991,6 +1388,18 @@ window.WEBTOON_EPISODES = [
           }
         ],
         "narration": "Web Audio API로 오디오 데이터를 다루고 Canvas로 파형을 표시한다."
+      },
+      {
+        "image": "./assets/images/ep09/panel_09.png",
+        "alt": "준호가 마이크 앞에서 화면의 위쪽 파형과 아래쪽 저장·분석 경로를 분리해 설명한다.",
+        "bubbles": [
+          {
+            "speaker": "준호",
+            "text": "화면 파형을 그리는 동안, 녹음은 따로 모아서 파일로 만들어요.",
+            "position": "top-left"
+          }
+        ],
+        "narration": "실시간 시각화는 AnalyserNode를, 녹음 파일은 MediaRecorder로 모은 Blob을 활용한다. React 예제는 다시 그릴 값과 장치 참조를 나눈다."
       },
       {
         "image": "./assets/images/ep09/panel_04.png",
@@ -1072,6 +1481,11 @@ window.WEBTOON_EPISODES = [
         ],
         "narration": "팀은 분석 화면에 사람이 설명할 자리를 남겼다."
       }
+    ],
+    "week": 13,
+    "sources": [
+      "13주차 멀티트랙 사운드 감정 분석기.pdf",
+      "13주차 Sound_Code_Insight.pdf"
     ]
   },
   {
@@ -1196,6 +1610,10 @@ window.WEBTOON_EPISODES = [
         "bubbles": [],
         "narration": "한 학기 동안 배운 기술을 가지고, 이제 다른 사람의 이야기를 듣는 연습을 계속한다."
       }
+    ],
+    "week": 14,
+    "sources": [
+      "14주차 영화 Her와 미래 감성컴퓨팅.pdf"
     ]
   }
 ];

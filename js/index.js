@@ -1,6 +1,6 @@
 (() => {
   const episodes = window.WEBTOON_EPISODES;
-  const { element, episodeUrl, readEpisodes } = window.Webtoon;
+  const { element, episodeUrl, episodeLabel, readEpisodes } = window.Webtoon;
   const grid = document.querySelector('#episode-grid');
   const statuses = new Map();
 
@@ -11,13 +11,13 @@
     }
   }
 
-  for (const episode of episodes) {
+  for (const [index, episode] of episodes.entries()) {
     const card = element('li', 'episode-card');
     const link = element('a', 'episode-card-link');
     const art = element('div', 'card-art');
     const image = element('img');
     const copy = element('div', 'card-copy');
-    const label = element('p', 'card-number', `${Number(episode.id)}화`);
+    const label = element('p', 'card-number', episodeLabel(episode, index));
     const status = element('span', 'read-status', '읽음');
     const title = element('h3', '', episode.title);
     const keywords = element('p', 'card-keywords', episode.keywords.join(' · '));

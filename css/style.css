@@ -138,6 +138,7 @@ button { cursor: pointer; }
 .section-heading { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; margin-bottom: 1.15rem; }
 .section-heading h2 { font-size: clamp(1.5rem, 3vw, 2.1rem); line-height: 1.2; letter-spacing: -0.055em; }
 .section-heading p, .site-footer { color: var(--muted); font-size: 0.82rem; }
+.course-weeks { margin-bottom: 1rem; color: var(--muted); font-size: 0.82rem; }
 .episode-grid {
   list-style: none;
   padding: 0;
@@ -266,6 +267,20 @@ button { cursor: pointer; }
   text-align: center;
   overflow-wrap: anywhere;
 }
+.episode-sources {
+  margin: 1.3rem 0 0;
+  padding: 0.8rem 1rem;
+  color: var(--muted);
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: 0.65rem;
+  font-size: 0.85rem;
+  overflow-wrap: anywhere;
+}
+.episode-sources summary { cursor: pointer; font-weight: 750; color: var(--ink); }
+.episode-sources ul { margin-top: 0.45rem; padding-left: 1.35rem; }
+.presenting .episode-sources { display: none; }
+
 .episode-nav, .presentation-controls {
   display: flex;
   align-items: center;

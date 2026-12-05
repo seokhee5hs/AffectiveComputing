@@ -1,6 +1,6 @@
 (() => {
   const episodes = window.WEBTOON_EPISODES;
-  const { element, episodeUrl, markRead } = window.Webtoon;
+  const { element, episodeUrl, episodeLabel, markRead } = window.Webtoon;
 
   const requested = new URLSearchParams(location.search).get('ep');
   const id = /^\d{1,2}$/.test(requested ?? '') ? requested.padStart(2, '0') : requested;
@@ -75,8 +75,8 @@
   const slides = episode.panels.map(renderPanel);
   panels.append(...slides);
 
-  for (const entry of episodes) {
-    const option = element('option', '', `${Number(entry.id)}화 · ${entry.title}`);
+  for (const [entryIndex, entry] of episodes.entries()) {
+    const option = element('option', '', `${episodeLabel(entry, entryIndex)} · ${entry.title}`);
     option.value = entry.id;
     select.append(option);
   }
@@ -99,10 +99,12 @@
   );
 
   document.querySelector('#episode-title').textContent = episode.title;
-  document.querySelector('#episode-number').textContent = `${Number(episode.id)}화`;
+  document.querySelector('#episode-number').textContent = episodeLabel(episode, index);
   document.querySelector('#episode-summary').textContent = episode.summary;
+  const sources = document.querySelector('#source-list');
+  for (const source of episode.sources) sources.append(element('li', '', source));
   document.querySelector('#sample-status').hidden = episode.status !== 'sample';
-  document.title = `${Number(episode.id)}화 ${episode.title} | ${document.title}`;
+  document.title = `${index + 1}화 ${episode.title} | ${document.title}`;
   document.querySelector('[data-viewer-controls]').hidden = false;
   content.hidden = false;
   progress.hidden = false;
