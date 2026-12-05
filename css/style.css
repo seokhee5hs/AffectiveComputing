@@ -177,6 +177,8 @@ button { cursor: pointer; }
 .card-keywords { margin-top: 0.4rem; padding-right: 0.8rem; color: var(--muted); font-size: 0.76rem; overflow-wrap: anywhere; }
 .card-arrow { position: absolute; right: 0.7rem; bottom: 0.85rem; color: var(--accent); line-height: 1; }
 .site-footer { padding: 1.1rem; text-align: center; border-top: 1px solid var(--line); }
+.production-note { font-size: 0.75rem; }
+.site-footer p + .production-note { margin-top: 0.35rem; }
 
 .viewer-header { position: sticky; top: 0; z-index: 5; }
 .viewer-tools { min-width: 0; display: flex; align-items: center; gap: 0.65rem; }
@@ -278,7 +280,7 @@ button { cursor: pointer; }
 .presenting .reader { width: min(calc(100% - 2rem), 88rem); }
 .presenting .episode-heading { padding: 0.5rem 0; }
 .presenting .episode-heading h1 { margin: 0; font-size: clamp(1rem, 2.3vw, 1.6rem); }
-.presenting .episode-heading p, .presenting .sample-status { display: none; }
+.presenting .episode-heading p, .presenting .sample-status, .presenting .site-footer { display: none; }
 .presenting .panel {
   margin-inline: auto;
   width: min(100%, max(24rem, calc((100dvh - 14.5rem) * 1.6)));
